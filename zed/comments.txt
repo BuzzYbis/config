@@ -1,0 +1,15 @@
+Theme:
+    Download minimal theme at: `https://zed-themes.com/themes/-C_bTZ6lXwgXHHVcGmutv?name=Light`
+    To install it, put the downloaded file into `~/.config/zed/themes`.
+
+Icon:
+    Download the extension at: `https://zed.dev/extensions/colored-zed-icons-theme`
+
+Font:
+    https://juliamono.netlify.app -> for Code and Terminal.
+
+Wrap guide:
+    Base is at 90, when doing languages that have specific wrapping need (e.g. COBOL) change it locally in the project inside `.zed/settings.json` overide.
+
+Git: 
+    When using in a company setup, check git providers.

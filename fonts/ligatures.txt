@@ -1,0 +1,22 @@
+A file to check the classical ligatures of a font. 
+
+0
+g
+@
+Jj
+*
+a 
+`
+-> => => |> ------- --> <----- <-> <=> <==> ===> <====
+f
+r
+== === ====
+<!--
+𝒜 ℬ 𝒞
+(There is some text)[]{} (_)
+⣰⣲⣴
+3
+7
+~
+<= >=
+!= =/= 

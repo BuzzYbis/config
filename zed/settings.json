@@ -1,0 +1,107 @@
+{
+  "autosave": {
+    "after_delay": {
+      "milliseconds": 500,
+    },
+  },
+
+  "theme": {
+    "mode": "light",
+    "light": "Light",
+    "dark": "Dark",
+  },
+  "icon_theme": "Colored Zed Icons Theme Dark",
+
+  "base_keymap": "JetBrains",
+
+  "buffer_font_family": "JuliaMono",
+  "buffer_font_features": {
+    "calt": true,
+    "zero": true,
+    "ss03": true,
+    "ss05": true,
+    "ss08": true,
+    "ss09": true,
+    "ss12": true,
+    "ss13": true,
+    "ss14": true,
+    "ss16": true,
+    "ss18": true,
+    "cv01": true,
+    "cv02": true,
+    "cv03": true,
+    "cv05": true,
+  },
+  "buffer_font_size": 14.5,
+  "buffer_font_weight": 400,
+  "buffer_line_height": "standard",
+
+  "ui_font_size": 15,
+
+  "active_pane_modifiers": {
+    "border_size": 0.0,
+    "inactive_opacity": 0.8,
+  },
+
+  "multi_cursor_modifier": "cmd_or_ctrl",
+  "show_edit_predictions": false,
+
+  "vim_mode": true,
+
+  "wrap_guides": [90],
+
+  "title_bar": {
+    "show_branch_icon": true,
+  },
+
+  "scrollbar": {
+    "selected_text": false,
+    "selected_symbol": false,
+    "axes": {
+      "horizontal": false,
+    },
+  },
+
+  "indent_guides": {
+    "enabled": true,
+    "line_width": 1,
+    "active_line_width": 2,
+    "coloring": "indent_aware",
+  },
+
+  "project_panel": {
+    "entry_spacing": "standard",
+  },
+
+  "outline_panel": {
+    "indent_size": 15,
+  },
+
+  "preferred_line_length": 90,
+
+  "journal": {
+    "hour_format": "hour24",
+  },
+
+  "languages": {
+    "Rust": {
+      "format_on_save": "on",
+    },
+    "C": {
+      "format_on_save": "on",
+    },
+    "C++": {
+      "format_on_save": "on",
+    },
+  },
+
+  "lsp": {
+    "rust-analyzer": {
+      "initialization_options": {
+        "rustfmt": {
+          "extraArgs": ["+nightly"],
+        },
+      },
+    },
+  },
+}
